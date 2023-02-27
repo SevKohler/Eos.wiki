@@ -32,6 +32,6 @@ requires compositions to be contained in order to generate output.
 ### Required 
 Requires the ehrIds to be linked beforehead via `/person`.
 
-Options:
+### Options
 
-Description:
+### Description
