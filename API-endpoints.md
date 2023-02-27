@@ -1,4 +1,7 @@
 ## `/person`
+### Required:
+EhrIds need to be existent in the openEHR platform. 
+
 ### Options
  List of ehrIds that you want to be linked or blank for converting every EHR contained in the platform. 
 
