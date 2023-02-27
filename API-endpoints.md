@@ -1,5 +1,5 @@
 ## `/person`
-### Required:
+### Required
 EhrIds need to be existent in the openEHR platform. 
 
 ### Options
@@ -23,7 +23,7 @@ Automatically loads composition of ehrIds and transforms them into OMOP.
 ### Required
 requires compositions to be contained in order to generate output.
 
-### Options:
+### Options
 
 ### Description
 
