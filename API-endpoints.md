@@ -25,7 +25,7 @@ requires compositions to be contained in order to generate output.
 
 ### Options:
 
-### Description:
+### Description
 
 ## Composition endpoint
 
