@@ -8,7 +8,7 @@ Depending on the application.yml setting, this can be either boilerplate persons
 Otherwise, it will map the compositions that are defined in `resources/person_data`.
 
 ## `/ehr`
-###Required
+### Required
 Before use the ehr needs to be linked using `/person`.
 
 ### Options
