@@ -6,11 +6,11 @@ Depending on the application.yml setting, this can be either boilerplate persons
 Otherwise, it will map the compositions that are defined in `resources/person_data`.
 
 ## `/ehr`
-required: before use the ehr needs to be linked using ´/person´.
+required: before use the ehr needs to be linked using `/person`.
 
 Options: List of ehrs which compositions are to be converted, or blank to convert all the compositions of the ehrs that where linked using the person endpoint. 
 
-## ´/generate-eras-period´
+## `/generate-eras-period`
 
 
 
