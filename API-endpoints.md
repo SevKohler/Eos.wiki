@@ -10,7 +10,7 @@ required: before use the ehr needs to be linked using `/person`.
 
 Options: List of ehrs which compositions are to be converted, or blank to convert all the compositions of the ehrs that where linked using the person endpoint. 
 
-Description:
+Description: automatically loads composition of ehrIds and transforms them into OMOP.
 ## `/generate-eras-period`
 required: requires compositions to be contained in order to generate output.
 
