@@ -15,7 +15,7 @@ Otherwise, it will map the compositions that are defined in `resources/person_da
 Before use the ehr needs to be linked using `/person`.
 
 ### Options
-List of ehrs which compositions are to be converted, or blank to convert all the compositions of the ehrs that where linked using the person endpoint. 
+List of ehrs which compositions are to be tranformed, or blank to convert all the compositions of the ehrs that where linked using the person endpoint. 
 
 ### Description
 Automatically loads composition of ehrIds and transforms them into OMOP.
@@ -38,4 +38,4 @@ Requires the ehrIds to be linked beforehead via `/person`.
 Composition attached as json or xml.
 
 ### Description
-Converts composition for the specified ehrId. 
+Transforms composition into OMOP CDM. 
