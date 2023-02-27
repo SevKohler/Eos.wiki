@@ -29,7 +29,7 @@ Triggers manually the generation of eras and periods, otherwise can be set using
 ### Description
 Triggers Eos so that it generates the eras and periods tables in the OMOP CDM db. 
 
-## `{eos_url}/ehr/{ehr_id}/composition`
+## `/ehr/{ehr_id}/composition`
 
 ### Required 
 Requires the ehrIds to be linked beforehead via `/person`.
