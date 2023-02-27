@@ -21,7 +21,7 @@ List of ehrs which compositions are to be tranformed, or blank to convert all th
 Automatically loads composition of ehrIds and transforms them into OMOP.
 ## `/generate-eras-period`
 ### Required
-requires compositions to be contained in order to generate output.
+Requires compositions to be contained in order to generate output.
 
 ### Options
 Triggers manually the generation of eras and periods, otherwise can be set using a cronjob in application.yml
