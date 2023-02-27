@@ -19,3 +19,9 @@ Options:
 Description:
 
 ## Composition endpoint
+
+required: requires the ehrIds to be linked beforehead via `/person`
+
+Options:
+
+Description:
