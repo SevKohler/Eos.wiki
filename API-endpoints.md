@@ -29,7 +29,8 @@ requires compositions to be contained in order to generate output.
 
 ## Composition endpoint
 
-required: requires the ehrIds to be linked beforehead via `/person`.
+### Required 
+Requires the ehrIds to be linked beforehead via `/person`.
 
 Options:
 
