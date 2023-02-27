@@ -1,22 +1,28 @@
 ## `/person`
-Options: List of ehrIds that you want to be linked or blank for converting every EHR contained in the platform. 
+### Options
+ List of ehrIds that you want to be linked or blank for converting every EHR contained in the platform. 
 
-Description: If called, generates a link between person and EHR. 
+### Description
+If called, generates a link between person and EHR. 
 Depending on the application.yml setting, this can be either boilerplate persons for each EHR. 
 Otherwise, it will map the compositions that are defined in `resources/person_data`.
 
 ## `/ehr`
-required: before use the ehr needs to be linked using `/person`.
+###Required
+Before use the ehr needs to be linked using `/person`.
 
-Options: List of ehrs which compositions are to be converted, or blank to convert all the compositions of the ehrs that where linked using the person endpoint. 
+### Options
+List of ehrs which compositions are to be converted, or blank to convert all the compositions of the ehrs that where linked using the person endpoint. 
 
-Description: automatically loads composition of ehrIds and transforms them into OMOP.
+### Description
+Automatically loads composition of ehrIds and transforms them into OMOP.
 ## `/generate-eras-period`
-required: requires compositions to be contained in order to generate output.
+### Required
+requires compositions to be contained in order to generate output.
 
-Options:
+### Options:
 
-Description:
+### Description:
 
 ## Composition endpoint
 
