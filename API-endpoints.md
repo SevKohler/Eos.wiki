@@ -24,8 +24,10 @@ Automatically loads composition of ehrIds and transforms them into OMOP.
 requires compositions to be contained in order to generate output.
 
 ### Options
+Triggers manually the generation of eras and periods, otherwise can be set using a cronjob in application.yml
 
 ### Description
+Triggers Eos so that it generates the eras and periods tables in the OMOP CDM db. 
 
 ## Composition endpoint
 
@@ -33,5 +35,6 @@ requires compositions to be contained in order to generate output.
 Requires the ehrIds to be linked beforehead via `/person`.
 
 ### Options
+
 
 ### Description
