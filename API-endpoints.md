@@ -19,7 +19,7 @@ List of ehrs which compositions are to be tranformed, or blank to convert all th
 
 ### Description
 Automatically loads composition of ehrIds and transforms them into OMOP.
-## `/generate-eras-period`
+## `/eras_period`
 ### Required
 Requires compositions to be contained in order to generate output.
 
