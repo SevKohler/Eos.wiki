@@ -1,6 +1,6 @@
 # Welcome to the Eos wiki!
 
-[connectEHR.pdf](https://github.com/SevKohler/Eos/files/11336402/connectEHR.pdf)
+![connectEHR](https://user-images.githubusercontent.com/5692615/234676639-4e00ee7e-25b8-430f-b91f-2cb071097fcb.svg)
 
 
 We defined four sections for you in the Table of Contents on the right.
