@@ -1,6 +1,4 @@
 # Welcome to the Eos wiki!
-![connectEHR](https://user-images.githubusercontent.com/5692615/234679600-432ab931-4561-48fe-8521-1bd57955b3bb.svg)
-
 
 We defined four sections for you in the Table of Contents on the right.
 
