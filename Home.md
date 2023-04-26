@@ -1,5 +1,8 @@
 # Welcome to the Eos wiki!
 
+[connectEHR.pdf](https://github.com/SevKohler/Eos/files/11336402/connectEHR.pdf)
+
+
 We defined four sections for you in the Table of Contents on the right.
 
 **General** contains a introduction and a overview about Eos. 
