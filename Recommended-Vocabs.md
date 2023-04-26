@@ -1,5 +1,5 @@
 
-Recommended Vocabs:
+Vocabs:
 =======
 
 | ID  | CDM	Code (cdm v5)    | 
